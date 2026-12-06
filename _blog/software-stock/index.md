@@ -2,7 +2,7 @@
 layout: blog_post
 title: "소프트웨어 재고"
 permalink: /blog/software-stock/
-publish_date: 2016-12-06
+publish_date: 2026-12-06
 excerpt: "쓰이지 않는 소프트웨어는 재고일 뿐이다. 소프트웨어 공장의 가치는 얼마나 쓰이는 소프트웨어를, 얼마나 다양하게 만들 수 있는지에 달려 있다는 생각을 정리한다."
 ---
 최근에 소프트웨어 공장(Software Factory) 개념에 대해 사람들이 많이 이야기하는 것 같다([BCG Platinion](https://www.bcgplatinion.com/insights/the-agentic-software-factory), [LaunchDarkly](https://launchdarkly.com/blog/why-ai-software-factories-wont-always-look-like-factories/)). 소프트웨어가 소프트웨어를 만든다는 것은 예전부터 있던 개념이다. 심지어 [스스로를 조립하는 로봇(self-assembly robot)](https://www.scientificamerican.com/article/self-assembling-robots/)의 개념도 한참 전부터 존재했다.
