@@ -181,7 +181,7 @@ Muratori 는 영상에서 도메인 모델을 따르는 OOP 패턴이 성행하�
 
 [Ivan Sutherland의 Sketchpad 영상](https://youtu.be/6orsmFndx_o?feature=shared)
 
-그런데 Muratori의 영상에서 Sketchpad를 보자마자 [Object Oriented Drawing](https://youtu.be/WgzdFoXLX9c?si=McK7izqXa7pleOpz) (OOD) 연구가 생각 났다. 이 연구를 학회에서 처음 보고나서 상당히 놀았었다. 당시에 나에게는 상당히 혁신적으로 다가왔다.
+그런데 Muratori의 영상에서 Sketchpad를 보자마자 [Object Oriented Drawing](https://youtu.be/WgzdFoXLX9c?si=McK7izqXa7pleOpz) (OOD) 연구가 생각 났다. 이 연구를 학회에서 처음 보고나서 상당히 놀랐었다. 당시에 나에게는 상당히 혁신적으로 다가왔다.
 
 [Object Oriented Drawing 영상](https://youtu.be/WgzdFoXLX9c?si=McK7izqXa7pleOpz)
 
