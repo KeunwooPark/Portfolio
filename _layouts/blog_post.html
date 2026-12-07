@@ -7,6 +7,12 @@ layout: default
     <div class="blog-post-header text-center">
       <h1>{{ page.title | safe }}</h1>
       <div class="date">{{ page.publish_date | date: "%B %-d, %Y" }}</div>
+      {% include translation.html %}
+      {% if twin %}
+      <div class="lang-switch">
+        {% if page.lang == 'en' %}<a href="{{ twin.url | relative_url }}" lang="ko">한국어 원문 보기</a>{% else %}<a href="{{ twin.url | relative_url }}" lang="en">Read in English</a>{% endif %}
+      </div>
+      {% endif %}
     </div>
     <div class="blog-content">
       {{ content }}

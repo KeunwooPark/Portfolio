@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,6 +17,15 @@
     <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}Keunwoo Park{% endif %}">
     <meta property="og:type" content="{% if page.layout == 'blog_post' %}article{% else %}website{% endif %}">
     <meta property="og:url" content="https://kwpark.io{{ page.url }}">
+    <meta property="og:locale" content="{% if page.lang == 'ko' %}ko_KR{% else %}en_US{% endif %}">
+    {% if page.layout == 'blog_post' %}
+    {% include translation.html %}
+    {% if twin %}
+    <link rel="alternate" hreflang="{{ page.lang }}" href="https://kwpark.io{{ page.url }}">
+    <link rel="alternate" hreflang="{{ twin.lang }}" href="https://kwpark.io{{ twin.url }}">
+    <meta property="og:locale:alternate" content="{% if twin.lang == 'ko' %}ko_KR{% else %}en_US{% endif %}">
+    {% endif %}
+    {% endif %}
     {% if page_desc != "" %}
     <meta property="og:description" content="{{ page_desc }}">
     {% endif %}
@@ -38,6 +47,7 @@
       "headline": {{ page.title | jsonify }},
       "url": "https://kwpark.io{{ page.url }}",
       "datePublished": "{{ page.publish_date | date_to_xmlschema }}",
+      "inLanguage": "{{ page.lang }}",
       "author": { "@type": "Person", "name": "Keunwoo Park", "url": "https://kwpark.io" }{% if page_desc != "" %},
       "description": {{ page_desc | jsonify }}{% endif %}
     }
@@ -87,6 +97,6 @@
     </div>
   </body>
   <footer class="mb-5">
-    {% if page.layout == 'blog_post' %}<a href="/blog/">back to blog</a> | {% endif %}<a href="/">back to home</a>
+    {% if page.layout == 'blog_post' %}<a href="{% if page.lang == 'en' %}/en/blog/{% else %}/blog/{% endif %}">back to blog</a> | {% endif %}<a href="/">back to home</a>
   </footer>
 </html>

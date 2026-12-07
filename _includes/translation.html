@@ -1,0 +1,10 @@
+{%- comment -%}
+  Finds the other-language version of a blog post bundle and assigns it to `twin`.
+  Korean: _blog/<slug>/index.md   English: _blog/<slug>/en.md
+{%- endcomment -%}
+{%- if page.lang == 'en' -%}
+  {%- assign twin_path = page.relative_path | replace: '/en.md', '/index.md' -%}
+{%- else -%}
+  {%- assign twin_path = page.relative_path | replace: '/index.md', '/en.md' -%}
+{%- endif -%}
+{%- assign twin = site.blog | where: 'relative_path', twin_path | first -%}

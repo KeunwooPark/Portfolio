@@ -23,6 +23,11 @@
 }
 
 /* Blog post page */
+.blog-post-header .lang-switch {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
 .blog-post-header {
   margin-top: 2rem;
   margin-bottom: 2rem;

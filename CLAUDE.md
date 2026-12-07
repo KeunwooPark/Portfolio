@@ -54,6 +54,15 @@ where they appear:
 
 Their images stay in `assets/img/publications/{project-name}/`.
 
+**English translations** sit in the same bundle as `_blog/<slug>/en.md`, with
+`lang: en` and `permalink: /blog/<slug>/en.html`. The `.html` file (rather than an
+`/en/` subfolder) keeps relative image paths resolving to the shared images.
+Korean posts get `lang: ko` from `defaults` in `_config.yml`. `_includes/translation.html`
+pairs `index.md` ↔ `en.md` by path. `blog_post.html` uses it for the language-switch link
+and `default.html` uses it for the `hreflang` tags. `/blog/` lists `lang: ko` posts and
+`/en/blog/` lists `lang: en` posts; both render `_includes/blog_index.html`. A post
+without `en.md` simply has no English version.
+
 ### Key frontmatter fields
 **Blog posts** (`layout: blog_post`): `title`, `permalink`, `publish_date`, `excerpt` (no `categories` — membership in the `_blog` collection is what makes it a blog post)
 
@@ -70,7 +79,8 @@ Their images stay in `assets/img/publications/{project-name}/`.
 1. Create `_blog/<slug>/index.md`.
 2. Set the frontmatter (see above), including `permalink: /blog/<slug>/`.
 3. Drop images into the same folder and reference them relatively: `![alt](photo.jpg)`.
-4. Update `last_updated` in `index.html`.
+4. Optionally add `en.md` (same front matter plus `lang: en`, with `permalink: /blog/<slug>/en.html`).
+5. Update `last_updated` in `index.html`.
 
 ### Adding a new publication/project post
 1. Create a file in `_posts/` following the naming convention `YYYY-MM-DD-slug.md`.

@@ -5,3 +5,13 @@
 collections:
   blog:
     output: true
+
+# Blog posts are Korean by default. An English translation lives next to the
+# original as `_blog/<slug>/en.md` with `lang: en` and
+# `permalink: /blog/<slug>/en.html` (so relative image paths keep working).
+defaults:
+  - scope:
+      path: ""
+      type: blog
+    values:
+      lang: ko
